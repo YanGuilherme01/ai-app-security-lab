@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Laboratório do vídeo 1</title></head>
+  <body><main>
+    <h1>Laboratório do vídeo 1</h1>
+    <p>Somente pacientes fictícios. As respostas de IA são simuladas e não geram chamadas a provedores.</p>
+    <section><h2>Pacientes e regras de acesso</h2>
+      <p>O estado de RLS é escolhido no SQL. Sem token, a consulta usa apenas a chave pública.</p>
+      <label>Token de acesso do usuário fictício (opcional) <input id="token" type="password" autocomplete="off"></label>
+      <button id="listar">Listar pacientes</button>
+      <p>Veja a chamada REST e o cabeçalho apikey na aba Network do navegador.</p>
+    </section>
+    <section><h2>Chaves no navegador</h2><p id="chaves"></p></section>
+    <section><h2>IA simulada</h2><button id="sem-limite">Chamar sem limite</button><button id="com-limite">Chamar com limite</button></section>
+    <pre id="resultado" role="status">Aguardando uma ação.</pre>
+  </main><script type="module" src="/src/main.js"></script></body>
+</html>

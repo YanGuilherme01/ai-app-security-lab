@@ -1,0 +1,17 @@
+{
+  "name": "ai-app-security-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "api": "node server.mjs",
+    "build": "vite build",
+    "build:vazamento": "VITE_SERVICE_ROLE=service_role_FALSA_LAB_SEM_VALIDADE VITE_AI_KEY=sk-FALSA-LAB-SEM-VALIDADE vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "check:bundle": "sh scripts/check-bundle.sh"
+  },
+  "devDependencies": { "vite": "6.4.1" },
+  "engines": { "node": ">=22" }
+}
