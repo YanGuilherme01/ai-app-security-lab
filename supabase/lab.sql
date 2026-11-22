@@ -50,6 +50,8 @@ begin
   end if;
 end $$;
 commit;
+-- Avisa a API REST (PostgREST) para recarregar o esquema; sem isso, a primeira chamada pode dar 404.
+notify pgrst, 'reload schema';
 select relrowsecurity from pg_class where oid = 'public.pacientes'::regclass;
 select policyname, cmd, roles, qual, with_check from pg_policies
 where schemaname = 'public' and tablename = 'pacientes';
